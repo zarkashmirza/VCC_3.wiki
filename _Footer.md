@@ -1,0 +1,1 @@
+&copy; 2026 Alien Archives Industry. Cataloging the unknown, one star system at a time.
