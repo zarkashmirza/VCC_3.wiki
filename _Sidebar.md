@@ -1,4 +1,9 @@
 ### [[Home]]
-* [[Project Purpose]]
-* [[Mission Statement]]
-* [[Wiki Structure]]
+
+### [[Getting Started & Setup Guide]]
+
+### [[User Guide & Core Features]]
+
+### [[Architecture & Contribution Guide]]
+
+### [[Credits & Acknowledgements]]
