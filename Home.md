@@ -1,6 +1,6 @@
 # Alien Archives Industry - Wiki Documentation
 
-*(Navigation: [Home](Home) | [Getting Started](Getting-Started) | [User Guide & Features](User-Guide-and-Features) | [Architecture & Contributing](Architecture-and-Contributing))* | *[Credits & Acknowledgements](Credits-&-Acknowledgements)*
+*(Navigation: [Home](Home) | [Getting Started](Getting-Started) | [User Guide & Features](User-Guide-and-Features) | [Architecture & Contributing](Architecture-and-Contributing)* | *[Credits & Acknowledgements](Credits-&-Acknowledgements)*
 
 Welcome to the official documentation wiki for **Alien Archives Industry**, an interactive science-fiction software platform designed to catalog, search, and visualize extraterrestrial civilizations, distant star systems, classified mission reports, and unresolved astronomical phenomena.
 

@@ -1,6 +1,6 @@
 # Credits & Acknowledgments
 
-*(Navigation: [Home](Home) | [Getting Started](Getting-Started) | [User Guide & Features](User-Guide-and-Features) | [Architecture & Contributing](Architecture-and-Contributing))* | *[Credits & Acknowledgements](Credits-&-Acknowledgements)*
+*(Navigation: [Home](Home) | [Getting Started](Getting-Started) | [User Guide & Features](User-Guide-and-Features) | [Architecture & Contributing](Architecture-and-Contributing)* | *[Credits & Acknowledgements](Credits-&-Acknowledgements)*
 
 The **Alien Archives Industry** platform is built through the collaboration of open-source contributors, asset creators, and technical libraries.
 
