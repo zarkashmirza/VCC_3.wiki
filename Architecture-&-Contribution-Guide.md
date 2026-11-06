@@ -1,6 +1,6 @@
 # Architecture & Contribution Guide
 
-*(Navigation: [Home](Home) | [Getting Started](Getting-Started) | [User Guide & Features](User-Guide-and-Features) | [Architecture & Contributing](Architecture-and-Contributing))*
+*(Navigation: [Home](Home) | [Getting Started](Getting-Started) | [User Guide & Features](User-Guide-and-Features) | [Architecture & Contributing](Architecture-and-Contributing))* | *[Credits & Acknowledgements](Credits-&-Acknowledgements)*
 
 This document outlines the software architecture of **Alien Archives Industry** and provides guidelines for developers wishing to contribute.
 

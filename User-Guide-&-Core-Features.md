@@ -1,6 +1,6 @@
 # User Guide & Core Features
 
-*(Navigation: [Home](Home) | [Getting Started](Getting-Started) | [User Guide & Features](User-Guide-and-Features) | [Architecture & Contributing](Architecture-and-Contributing))*
+*(Navigation: [Home](Home) | [Getting Started](Getting-Started) | [User Guide & Features](User-Guide-and-Features) | [Architecture & Contributing](Architecture-and-Contributing))* | *[Credits & Acknowledgements](Credits-&-Acknowledgements)*
 
 This guide details the core software features available within **Alien Archives Industry** and explains how to navigate and utilize each module.
 

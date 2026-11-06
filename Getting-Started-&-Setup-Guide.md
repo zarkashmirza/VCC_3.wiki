@@ -1,6 +1,6 @@
 # Getting Started & Setup Guide
 
-*(Navigation: [Home](Home) | [Getting Started](Getting-Started) | [User Guide & Features](User-Guide-and-Features) | [Architecture & Contributing](Architecture-and-Contributing))*
+*(Navigation: [Home](Home) | [Getting Started](Getting-Started) | [User Guide & Features](User-Guide-and-Features) | [Architecture & Contributing](Architecture-and-Contributing))* | *[Credits & Acknowledgements](Credits-&-Acknowledgements)*
 
 This guide provides instructions for setting up a local development environment and deploying the **Alien Archives Industry** platform locally.
 
